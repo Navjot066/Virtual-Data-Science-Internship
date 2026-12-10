@@ -1,0 +1,13 @@
+Customer_ID,Age,Gender,Purchase_Amount,City
+101,22,Female,1500,Jalandhar
+102,25,Male,2000,Delhi
+103,,Female,1200,Amritsar
+104,30,Male,2500,Ludhiana
+105,28,Female,1800,Jalandhar
+106,25,Male,2000,Delhi
+107,35,Female,,Chandigarh
+108,22,Female,1500,Jalandhar
+109,29,Male,3000,Amritsar
+110,,Female,2200,Ludhiana
+105,28,Female,1800,Jalandhar
+102,25,Male,2000,Delhi
